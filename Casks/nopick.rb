@@ -2,13 +2,12 @@ cask "nopick" do
   version "0.1.0"
   sha256 "9c5bd6e328c80658fd752cf7e6f8e4c54fd9a8eadc759adb7228e90edffd251c"
 
-  url "https://dl.getnopick.com/releases/NoPick-#{version}.dmg",
-      verified: "dl.getnopick.com/releases/"
+  url "https://dl.getnopick.com/releases/NoPick-#{version}.dmg"
   name "NoPick"
   desc "Offline-first native macOS bilingual Pinyin input method with local AI translation"
   homepage "https://getnopick.com/"
 
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
   depends_on arch: :arm64
 
   app "NoPick.app"
