@@ -1,6 +1,6 @@
 cask "nopick" do
-  version "0.1.3"
-  sha256 "9ba22d91cd770ea1421e8111a12e257046d997c66d16caf68e693f28399d1c2d"
+  version "0.1.4"
+  sha256 "88f85bf6d5e15fb4fd4127a3fca7cf266984af98b92169b1627b78b6f38e6d98"
 
   url "https://dl.getnopick.com/releases/NoPick-#{version}.dmg"
   name "NoPick"
